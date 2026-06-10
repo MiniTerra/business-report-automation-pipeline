@@ -1,0 +1,11 @@
+order_id,date,store,product,category,quantity,unit_price,payment_method
+1001,2026-01-03,North Branch,Laptop,Electronics,2,850.00,Card
+1002,2026-01-03,South Branch,Mouse,Electronics,5,20.00,Cash
+1003,2026-01-04,East Branch,Office Chair,Furniture,3,120.00,Card
+1004,2026-01-04,North Branch,Desk,Furniture,1,250.00,Bank Transfer
+1005,2026-01-05,West Branch,Keyboard,Electronics,4,45.00,Card
+1006,2026-01-05,South Branch,Monitor,Electronics,2,180.00,Cash
+1007,2026-01-06,East Branch,Notebook,Stationery,10,3.50,Card
+1008,2026-01-06,North Branch,Pen Pack,Stationery,15,2.00,Cash
+1009,2026-01-07,West Branch,Laptop,Electronics,1,850.00,Card
+1010,2026-01-07,South Branch,Desk,Furniture,2,250.00,Bank Transfer
