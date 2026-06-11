@@ -1,4 +1,5 @@
 import pandas as pd
+import logging
 from pathlib import Path
 
 def load_sales_files(input_folder: Path) -> pd.DataFrame:
@@ -13,6 +14,6 @@ def load_sales_files(input_folder: Path) -> pd.DataFrame:
         df = pd.read_csv(file)
         df["source_file"] = file.name
         dataframes.append(df)
-        print(f"Loading: {file.name}")
+        logging.info(f"Loading: {file.name}")
 
     return pd.concat(dataframes, ignore_index=True)

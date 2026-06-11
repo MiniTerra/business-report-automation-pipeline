@@ -4,5 +4,6 @@ __pycache__/
 
 data/output/
 data/database/
-
 *.db
+
+pipeline.log

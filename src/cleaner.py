@@ -8,6 +8,15 @@ def clean_sales_data(df: pd.DataFrame):
     if missing_columns:
         raise ValueError(f"Missing required columns: {missing_columns}")
     
+    df = df.copy()
+
+    df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    df["quantity"] = pd.to_numeric(df["quantity"], errors="coerce")
+    df["unit_price"] = pd.to_numeric(df["unit_price"], errors="coerce")
+    
+    duplicate_orders_df = df[df.duplicated(subset=["order_id"], keep=False)].copy()
+    df = df.drop_duplicates(subset=["order_id"], keep="first")
+
     valid_mask = (
         df["order_id"].notna()
         & df["date"].notna()
@@ -29,4 +38,4 @@ def clean_sales_data(df: pd.DataFrame):
 
     invalid_rows_count = len(invalid_rows_df)
 
-    return clean_df, invalid_rows_df, invalid_rows_count
+    return clean_df, duplicate_orders_df, invalid_rows_df, invalid_rows_count

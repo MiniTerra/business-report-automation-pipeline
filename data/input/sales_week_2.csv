@@ -9,3 +9,5 @@ order_id,date,store,product,category,quantity,unit_price,payment_method
 1018,2026-01-13,South Branch,Laptop,Electronics,1,850.00,Card
 1019,2026-01-14,North Branch,Monitor,Electronics,2,180.00,Card
 1020,2026-01-14,East Branch,Mouse,Electronics,6,20.00,Cash
+1018,2026-01-15,South Branch,Laptop,Electronics,1,850.00,Card
+1019,2026-01-15,North Branch,Monitor,Electronics,2,180.00,Card
